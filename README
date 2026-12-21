@@ -22,7 +22,7 @@ Date Range: 1–30 November 2026
 
 Format: CSV
 
-Dataset Type: Real world used
+Dataset Type: Truck Fleet Trip Dataset
 
 Features
 
@@ -110,3 +110,18 @@ Project
 
 This dataset is associated with Fuel IQ, a truck fuel prediction and anomaly detection project focused on analyzing trip-level fuel consumption, identifying unusual fuel patterns and improving fleet fuel efficiency.
 
+Documentation
+
+For detailed information about the dataset, refer to the following documents:
+
+Data Provenance and Methodology
+
+Data Dictionary
+
+Dataset Validation Report
+
+Sources and References
+
+Additional Information
+
+These documents provide further details about dataset structure, feature descriptions, validation checks, and relevant transportation industry references.
