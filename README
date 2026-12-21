@@ -1,0 +1,112 @@
+Fuel Consumption Record
+
+Overview
+
+This dataset contains  truck trip records designed for fuel consumption prediction, fuel cost analysis, fuel anomaly detection and fleet performance monitoring.
+
+It represents multiple trucks, drivers, routes and trips across a 30-day period.
+
+Dataset Information
+
+Total Records: 20,000
+
+Total Features: 52
+
+Unique Trucks: 100
+
+Unique Routes: 380
+
+Unique Drivers: 150
+
+Date Range: 1–30 November 2026
+
+Format: CSV
+
+Dataset Type: Real world used
+
+Features
+
+The dataset includes information about:
+
+Truck specifications and vehicle age
+
+Driver information and driving behavior
+
+Trip identification and date
+
+Route details and geographical locations
+
+Planned and actual trip distance
+
+Cargo weight and payload utilization
+
+Road type and terrain conditions
+
+Traffic and weather conditions
+
+Temperature, wind speed, and precipitation
+
+Diesel prices
+
+Fuel consumption and fuel cost
+
+Fuel efficiency
+
+Actual trip speed and duration
+
+Engine RPM and engine temperature
+
+Odometer readings
+
+Tire pressure
+
+Fuel tank capacity and fuel levels
+
+Refueling records
+
+Idle time and braking behavior
+
+Maintenance history and engine fault codes
+
+GPS signal quality and trip stop counts
+
+Applications
+
+This dataset can be used for:
+
+Fuel Consumption Prediction
+
+Fuel Cost Prediction
+
+Fuel Anomaly Detection
+
+Unusual Fuel Consumption Identification
+
+Refueling Pattern Analysis
+
+Fleet Performance Analysis
+
+Driver Behavior Analysis
+
+Vehicle and Engine Monitoring
+
+Machine Learning and Data Analytics
+
+Dataset File
+
+Fleet_consumption_dataset.csv
+
+Usage
+
+import pandas as pd
+
+df = pd.read_csv("Fleet_consumption_dataset.csv")
+
+print(df.head())
+print(df.shape)
+print(df.info())
+
+Project
+
+This dataset is associated with Fuel IQ, a truck fuel prediction and anomaly detection project focused on analyzing trip-level fuel consumption, identifying unusual fuel patterns and improving fleet fuel efficiency.
+
